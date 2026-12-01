@@ -1,0 +1,14 @@
+#mainMyTeam {
+    min-height: 100vh;
+    width: 100%;
+    padding: 40px;
+    box-sizing: border-box;
+
+    background: #111827;
+    color: white;
+}
+#mainMyTeam h1 {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 35px;
+}

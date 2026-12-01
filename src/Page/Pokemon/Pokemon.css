@@ -1,0 +1,78 @@
+#mainPokemanPage {
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px 5%;
+    background: #111827;
+    color: #ffffff;
+    box-sizing: border-box;
+}
+#pokemonHeader {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+#pokemonHeader h1 {
+    width: 100%;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    color: #ffffff;
+}
+#allPokemontype {
+    padding: 10px 20px;
+    background: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+#allPokemontype p {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #ffffff;
+}
+#allPokemontype:hover {
+    background: #facc15;
+    border-color: #facc15;
+    transform: translateY(-3px);
+}
+#allPokemontype:hover p {
+    color: #111827;
+}
+#pokemonHeader input {
+    width: 100%;
+    max-width: 350px;
+    padding: 13px 16px;
+    margin-top: 10px;
+    background: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    outline: none;
+    color: #ffffff;
+    font-size: 15px;
+}
+#pokemonHeader input::placeholder {
+    color: #9ca3af;
+}
+#pokemonHeader input:focus {
+    border-color: #facc15;
+}
+
+@media (max-width: 768px) {
+    #mainPokemanPage {
+        padding: 20px 4%;
+    }
+    #pokemonHeader h1 {
+        font-size: 28px;
+    }
+    #allPokemontype {
+        padding: 8px 14px;
+    }
+    #pokemonHeader input {
+        max-width: 100%;
+    }
+}

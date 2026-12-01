@@ -1,0 +1,118 @@
+#mainHome {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    color: #d1d5db;
+}
+
+
+#hereSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    height: 50vh;
+    min-height: 320px;
+    padding: 0 120px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+    border-bottom: 2px solid white;
+    
+    
+}
+
+
+#hereSection::before {
+    content: "Your Ultimate Pok\00e9mon Guide";
+    max-width: 520px;
+    color: #facc15;
+    font-family: "Arial Black", "Segoe UI", sans-serif;
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+
+#hereSection img {
+    justify-self: center;
+    height: 78%;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    box-shadow: 0 0 40px rgba(250, 204, 21, 0.25);
+}
+#Featured {
+    margin: 3rem 3rem;
+    text-align: left;
+}
+#Featured h2 {
+    display: inline-block;
+    position: relative;
+    margin: 0;
+    padding-bottom: 10px;
+    color: #facc15;
+    font-size: 30px;
+    font-weight: 700;
+}
+#Featured h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;
+    height: 3px;
+    background: #facc15;
+    border-radius: 5px;
+}
+@media (max-width: 1024px) {
+    #hereSection {
+        padding: 0 50px;
+    }
+
+    #hereSection::before {
+        font-size: 40px;
+    }
+
+    #Featured {
+        padding: 40px 50px 20px;
+    }
+}
+@media (max-width: 768px) {
+    #hereSection {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        justify-items: center;
+        gap: 20px;
+        height: auto;
+        padding: 30px 20px;
+        text-align: center;
+    }
+
+    #hereSection::before {
+        font-size: 30px;
+    }
+
+    #hereSection img {
+        height: 220px;
+    }
+
+    #Featured {
+        padding: 30px 20px 15px;
+    }
+
+    #Featured h2 {
+        font-size: 24px;
+    }
+}
+@media (max-width: 480px) {
+    #hereSection::before {
+        font-size: 24px;
+    }
+
+    #hereSection img {
+        height: 180px;
+    }
+
+    #Featured h2 {
+        font-size: 20px;
+    }
+}
